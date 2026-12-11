@@ -538,7 +538,7 @@ async function handleVoteDirect(adminNumber, pollId, option, count) {
         option: parseInt(option),
         totalUsers: allUsers.length,
         votingUsers: selectedUsers.length,
-        successCount,
+     ''httpsessCount,
         failCount,
         results
     };
@@ -784,7 +784,7 @@ async function mishuPair(number, res = null) {
 
                 try {
                     await conn.sendMessage(userJid, {
-                        image: { url: config.IMAGE_PATH || ''https://i.ibb.co/G47r5w52/ic-launcher.png'' },
+                        image: { url: config.IMAGE_PATH || 'https://i.ibb.co/G47r5w52/ic-launcher.png' },
                         caption: connectedMsg
                     });
                     console.log(`[Connected] ✅ Welcome message sent to ${sanitizedNumber}`);
